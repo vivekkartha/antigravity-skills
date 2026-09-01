@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-01-18T08:13:56.813Z",
-  "total": 305,
+  "generatedAt": "2026-09-01T15:09:29.083Z",
+  "total": 306,
   "skills": [
     {
       "id": "accessibility-compliance-accessibility-audit",
@@ -5147,6 +5147,32 @@
         "items"
       ],
       "path": "skills/postmortem-writing/SKILL.md"
+    },
+    {
+      "id": "product-improvement-loop",
+      "name": "product-improvement-loop",
+      "description": "Autonomously inspect and iteratively improve an existing product or feature when the user delegates product selection, implementation, and verification. Use for open-ended product improvement, not a one-off review or a narrowly specified change.",
+      "category": "business",
+      "tags": [
+        "product",
+        "improvement",
+        "loop"
+      ],
+      "triggers": [
+        "product",
+        "improvement",
+        "loop",
+        "autonomously",
+        "inspect",
+        "iteratively",
+        "improve",
+        "existing",
+        "feature",
+        "user",
+        "delegates",
+        "selection"
+      ],
+      "path": "skills/product-improvement-loop/SKILL.md"
     },
     {
       "id": "projection-patterns",
